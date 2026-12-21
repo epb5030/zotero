@@ -32,8 +32,8 @@
     "url": "^0.11.0"
   },
   "devDependencies": {
-    "@babel/cli": "^7.26.4",
-    "@babel/core": "^7.26.0",
+    "@babel/cli": "^8.1.8",
+    "@babel/core": "^7.29.21",
     "@babel/eslint-parser": "^7.25.9",
     "@babel/eslint-plugin": "^7.25.9",
     "@babel/preset-react": "^7.26.3",
@@ -44,7 +44,7 @@
     "babel-plugin-transform-es2015-modules-commonjs": "^6.26.2",
     "browserify": "^14.5.0",
     "chai": "^4.1.2",
-    "chokidar": "^2.1.2",
+    "chokidar": "^6.0.1",
     "co-mocha": "^1.2.1",
     "colors": "^1.4.0",
     "eslint": "^9.17.0",
@@ -55,11 +55,11 @@
     "globals": "^15.14.0",
     "globby": "^6.1.0",
     "jspath": "^0.4.0",
-    "mocha": "^10.4.0",
+    "mocha": "^12.0.3",
     "multimatch": "^2.1.0",
     "pako": "^2.1.0",
     "react-virtualized": "^9.22.4",
-    "sass": "^1.69.5",
+    "sass": "^1.109.0",
     "sinon": "^7.3.2",
     "universalify": "^0.1.1"
   }
